@@ -1,0 +1,88 @@
+{
+  "video_id": "Movxuvioa-U",
+  "title": "BTC, Dominance, Polkadot Crowdloans, DeFi Gems - BaconDAO community call",
+  "url": "https://www.youtube.com/watch?v=Movxuvioa-U",
+  "tab": "streams",
+  "duration_seconds": 7463,
+  "status": "analyzed",
+  "source_method": "youtube_public_captions",
+  "processed_at": 1795939318,
+  "analysis": {
+    "transcript_sha256": "a791924ecb99a27f5243ea030f3a97732a45792aac4381a819c1158901ae7933",
+    "word_count": 16623,
+    "category_counts": {
+      "btc_regime": 3,
+      "moving_averages": 0,
+      "macro": 17,
+      "entry": 56,
+      "exit": 8,
+      "risk": 8,
+      "futures": 14,
+      "alt_relative": 0,
+      "narrative": 32,
+      "liquidity": 12
+    },
+    "assets": [
+      "BTC",
+      "ETH",
+      "SOL",
+      "DOGE",
+      "LINK",
+      "AVAX",
+      "ADA",
+      "NEAR",
+      "HYPE"
+    ],
+    "rule_flags": {
+      "wait_for_weekly_confirmation": false,
+      "bitcoin_as_core": false,
+      "altcoins_as_temporary_trades": false,
+      "three_month_altcoin_horizon": false,
+      "avoid_high_leverage": false,
+      "macro_liquidity_matters": false,
+      "measure_alts_vs_btc": false,
+      "use_50w_for_confirmation": false,
+      "use_200w_for_value": false,
+      "buy_in_tranches": false,
+      "target_and_time_deadline": false
+    },
+    "leverage_mentions": [
+      "10x",
+      "3x",
+      "5x"
+    ],
+    "percentage_mentions": [],
+    "price_mentions": [],
+    "time_horizon_mentions": [
+      "10 years",
+      "12 days",
+      "12 hour",
+      "15 hours",
+      "16 hours",
+      "22 months",
+      "35 minute",
+      "72 hours",
+      "five hours",
+      "four hours",
+      "four years",
+      "one month",
+      "three days",
+      "two days",
+      "two hours",
+      "two months",
+      "two weeks",
+      "two years"
+    ],
+    "indicators": [
+      "RSI"
+    ],
+    "action_counts": {
+      "buy": 44,
+      "sell": 8,
+      "hold": 8,
+      "wait": 11,
+      "short": 6,
+      "long": 7
+    }
+  }
+}
