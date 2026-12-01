@@ -1,13 +1,13 @@
 {
-  "updated_at": 1796030335,
+  "updated_at": 1796094601,
   "catalog_total": 2172,
   "target_total_shorts_streams": 1992,
-  "analyzed_total": 522,
+  "analyzed_total": 528,
   "analyzed_by_tab": {
-    "shorts": 436,
+    "shorts": 442,
     "streams": 86
   },
-  "pending_total": 1470,
-  "failure_records": 1470,
-  "completion_pct": 26.2
+  "pending_total": 1464,
+  "failure_records": 1464,
+  "completion_pct": 26.51
 }
