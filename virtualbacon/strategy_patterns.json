@@ -1,14 +1,14 @@
 {
-  "updated_at": 1796506815,
-  "videos_analyzed": 539,
+  "updated_at": 1796546427,
+  "videos_analyzed": 541,
   "source_methods": {
-    "youtube_public_captions": 471,
-    "youtube_transcript_api": 68
+    "youtube_public_captions": 472,
+    "youtube_transcript_api": 69
   },
   "category_occurrences": {
-    "btc_regime": 4975,
-    "entry": 2479,
-    "futures": 2294,
+    "btc_regime": 4983,
+    "entry": 2482,
+    "futures": 2296,
     "narrative": 2115,
     "macro": 1968,
     "liquidity": 843,
@@ -24,17 +24,17 @@
     "altcoins_as_temporary_trades": 9,
     "wait_for_weekly_confirmation": 8,
     "buy_in_tranches": 4,
-    "use_200w_for_value": 3,
     "use_50w_for_confirmation": 3,
+    "use_200w_for_value": 3,
     "target_and_time_deadline": 1
   },
   "asset_video_counts": {
-    "BTC": 306,
-    "ETH": 225,
+    "BTC": 307,
+    "ETH": 226,
     "SOL": 108,
     "LINK": 83,
     "HYPE": 67,
-    "XRP": 59,
+    "XRP": 60,
     "AVAX": 56,
     "NEAR": 46,
     "ADA": 39,
@@ -45,10 +45,10 @@
     "XMR": 2
   },
   "action_occurrences": {
-    "buy": 1429,
-    "long": 1154,
-    "hold": 830,
-    "short": 713,
+    "buy": 1431,
+    "long": 1155,
+    "hold": 835,
+    "short": 714,
     "sell": 541,
     "wait": 365
   }
