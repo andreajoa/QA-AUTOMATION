@@ -1,0 +1,65 @@
+{
+  "video_id": "a-ltyuY2Iqg",
+  "title": "How Much Bitcoin Will Make You A Millionaire? #crypto #bitcoin #btc",
+  "url": "https://www.youtube.com/shorts/a-ltyuY2Iqg",
+  "tab": "shorts",
+  "duration_seconds": null,
+  "status": "analyzed",
+  "source_method": "youtube_transcript_api",
+  "processed_at": 1796634383,
+  "analysis": {
+    "transcript_sha256": "112e37e8c9641268162158861f47d921d6b56a27e3783fd506fa6517619b9a8f",
+    "word_count": 174,
+    "category_counts": {
+      "btc_regime": 7,
+      "moving_averages": 0,
+      "macro": 0,
+      "entry": 0,
+      "exit": 0,
+      "risk": 1,
+      "futures": 1,
+      "alt_relative": 0,
+      "narrative": 0,
+      "liquidity": 0
+    },
+    "assets": [
+      "BTC"
+    ],
+    "rule_flags": {
+      "wait_for_weekly_confirmation": false,
+      "bitcoin_as_core": true,
+      "altcoins_as_temporary_trades": false,
+      "three_month_altcoin_horizon": false,
+      "avoid_high_leverage": false,
+      "macro_liquidity_matters": false,
+      "measure_alts_vs_btc": false,
+      "use_50w_for_confirmation": false,
+      "use_200w_for_value": false,
+      "buy_in_tranches": false,
+      "target_and_time_deadline": false
+    },
+    "leverage_mentions": [
+      "100x"
+    ],
+    "percentage_mentions": [
+      "90%",
+      "95%"
+    ],
+    "price_mentions": [
+      "$1 m",
+      "$200,000 "
+    ],
+    "time_horizon_mentions": [
+      "two years"
+    ],
+    "indicators": [],
+    "action_counts": {
+      "buy": 0,
+      "sell": 0,
+      "hold": 2,
+      "wait": 0,
+      "short": 0,
+      "long": 1
+    }
+  }
+}
