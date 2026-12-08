@@ -1,0 +1,60 @@
+{
+  "video_id": "HVcQXL8OAbE",
+  "title": "Why I still hold Ampleforth crypto",
+  "url": "https://www.youtube.com/shorts/HVcQXL8OAbE",
+  "tab": "shorts",
+  "duration_seconds": null,
+  "status": "analyzed",
+  "source_method": "youtube_transcript_api",
+  "processed_at": 1796698882,
+  "analysis": {
+    "transcript_sha256": "a69177843bd869e8a1809790f93e3db6b690b929efb9ec39fec03a165dbf907a",
+    "word_count": 285,
+    "category_counts": {
+      "btc_regime": 2,
+      "moving_averages": 0,
+      "macro": 0,
+      "entry": 0,
+      "exit": 1,
+      "risk": 0,
+      "futures": 0,
+      "alt_relative": 0,
+      "narrative": 1,
+      "liquidity": 0
+    },
+    "assets": [
+      "BTC"
+    ],
+    "rule_flags": {
+      "wait_for_weekly_confirmation": false,
+      "bitcoin_as_core": false,
+      "altcoins_as_temporary_trades": false,
+      "three_month_altcoin_horizon": false,
+      "avoid_high_leverage": false,
+      "macro_liquidity_matters": false,
+      "measure_alts_vs_btc": false,
+      "use_50w_for_confirmation": false,
+      "use_200w_for_value": false,
+      "buy_in_tranches": false,
+      "target_and_time_deadline": false
+    },
+    "leverage_mentions": [],
+    "percentage_mentions": [
+      "30%",
+      "5%"
+    ],
+    "price_mentions": [
+      "$10 m"
+    ],
+    "time_horizon_mentions": [],
+    "indicators": [],
+    "action_counts": {
+      "buy": 0,
+      "sell": 0,
+      "hold": 8,
+      "wait": 0,
+      "short": 0,
+      "long": 0
+    }
+  }
+}
