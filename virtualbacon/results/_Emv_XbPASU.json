@@ -1,0 +1,58 @@
+{
+  "video_id": "_Emv_XbPASU",
+  "title": "Why you need Bitcoin and Ethereum in your portfolio!",
+  "url": "https://www.youtube.com/shorts/_Emv_XbPASU",
+  "tab": "shorts",
+  "duration_seconds": null,
+  "status": "analyzed",
+  "source_method": "youtube_transcript_api",
+  "processed_at": 1797235202,
+  "analysis": {
+    "transcript_sha256": "a6413f0b54e6159314f64345503bd6d2b897b927d3141afca7354cf690c2ef31",
+    "word_count": 232,
+    "category_counts": {
+      "btc_regime": 12,
+      "moving_averages": 0,
+      "macro": 0,
+      "entry": 0,
+      "exit": 1,
+      "risk": 0,
+      "futures": 0,
+      "alt_relative": 1,
+      "narrative": 0,
+      "liquidity": 0
+    },
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "rule_flags": {
+      "wait_for_weekly_confirmation": false,
+      "bitcoin_as_core": true,
+      "altcoins_as_temporary_trades": false,
+      "three_month_altcoin_horizon": false,
+      "avoid_high_leverage": false,
+      "macro_liquidity_matters": false,
+      "measure_alts_vs_btc": false,
+      "use_50w_for_confirmation": false,
+      "use_200w_for_value": false,
+      "buy_in_tranches": false,
+      "target_and_time_deadline": false
+    },
+    "leverage_mentions": [],
+    "percentage_mentions": [
+      "50%"
+    ],
+    "price_mentions": [],
+    "time_horizon_mentions": [],
+    "indicators": [],
+    "action_counts": {
+      "buy": 0,
+      "sell": 1,
+      "hold": 3,
+      "wait": 0,
+      "short": 0,
+      "long": 0
+    }
+  }
+}

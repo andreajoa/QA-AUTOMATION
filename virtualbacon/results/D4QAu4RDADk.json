@@ -1,0 +1,62 @@
+{
+  "video_id": "D4QAu4RDADk",
+  "title": "What’s in my Crypto portfolio? #crypto #altcoins #bitcoin",
+  "url": "https://www.youtube.com/shorts/D4QAu4RDADk",
+  "tab": "shorts",
+  "duration_seconds": null,
+  "status": "analyzed",
+  "source_method": "youtube_transcript_api",
+  "processed_at": 1797235226,
+  "analysis": {
+    "transcript_sha256": "67448e86c61294b20249d4f89796fc0c35e19719969f2b990960a5306f444214",
+    "word_count": 144,
+    "category_counts": {
+      "btc_regime": 2,
+      "moving_averages": 0,
+      "macro": 0,
+      "entry": 0,
+      "exit": 0,
+      "risk": 0,
+      "futures": 0,
+      "alt_relative": 0,
+      "narrative": 4,
+      "liquidity": 0
+    },
+    "assets": [
+      "BTC",
+      "ETH",
+      "NEAR"
+    ],
+    "rule_flags": {
+      "wait_for_weekly_confirmation": false,
+      "bitcoin_as_core": false,
+      "altcoins_as_temporary_trades": false,
+      "three_month_altcoin_horizon": false,
+      "avoid_high_leverage": false,
+      "macro_liquidity_matters": false,
+      "measure_alts_vs_btc": false,
+      "use_50w_for_confirmation": false,
+      "use_200w_for_value": false,
+      "buy_in_tranches": false,
+      "target_and_time_deadline": false
+    },
+    "leverage_mentions": [],
+    "percentage_mentions": [
+      "10%",
+      "20%",
+      "6%",
+      "8%"
+    ],
+    "price_mentions": [],
+    "time_horizon_mentions": [],
+    "indicators": [],
+    "action_counts": {
+      "buy": 0,
+      "sell": 0,
+      "hold": 0,
+      "wait": 0,
+      "short": 0,
+      "long": 0
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "video_id": "wt7NUZmIAjU",
+  "title": "When will I buy more Bitcoin? #crypto #btc #bitcoin",
+  "url": "https://www.youtube.com/shorts/wt7NUZmIAjU",
+  "tab": "shorts",
+  "duration_seconds": null,
+  "status": "analyzed",
+  "source_method": "youtube_transcript_api",
+  "processed_at": 1797235220,
+  "analysis": {
+    "transcript_sha256": "6c83a4b8d56e466ce3cc500b267d7f4a01939dab1f025a3e0fc0890480a1c2b6",
+    "word_count": 196,
+    "category_counts": {
+      "btc_regime": 5,
+      "moving_averages": 2,
+      "macro": 0,
+      "entry": 5,
+      "exit": 0,
+      "risk": 0,
+      "futures": 0,
+      "alt_relative": 0,
+      "narrative": 0,
+      "liquidity": 1
+    },
+    "assets": [
+      "BTC"
+    ],
+    "rule_flags": {
+      "wait_for_weekly_confirmation": false,
+      "bitcoin_as_core": false,
+      "altcoins_as_temporary_trades": true,
+      "three_month_altcoin_horizon": false,
+      "avoid_high_leverage": false,
+      "macro_liquidity_matters": false,
+      "measure_alts_vs_btc": false,
+      "use_50w_for_confirmation": false,
+      "use_200w_for_value": false,
+      "buy_in_tranches": false,
+      "target_and_time_deadline": false
+    },
+    "leverage_mentions": [],
+    "percentage_mentions": [],
+    "price_mentions": [],
+    "time_horizon_mentions": [
+      "200 day",
+      "6 months"
+    ],
+    "indicators": [
+      "200D MA",
+      "EMA"
+    ],
+    "action_counts": {
+      "buy": 3,
+      "sell": 0,
+      "hold": 0,
+      "wait": 0,
+      "short": 0,
+      "long": 0
+    }
+  }
+}
