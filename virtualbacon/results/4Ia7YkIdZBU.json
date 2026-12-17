@@ -1,0 +1,58 @@
+{
+  "video_id": "4Ia7YkIdZBU",
+  "title": "What’s my simple Bitcoin investing strategy #Bitcoin #crypto #cryptoinvesting #cryptotrading",
+  "url": "https://www.youtube.com/shorts/4Ia7YkIdZBU",
+  "tab": "shorts",
+  "duration_seconds": null,
+  "status": "analyzed",
+  "source_method": "youtube_public_captions",
+  "processed_at": 1797468867,
+  "analysis": {
+    "transcript_sha256": "0f95f899bc8cb448344128f2f68e6ef392613dedc63f191ff5d0cd44a3593ce2",
+    "word_count": 191,
+    "category_counts": {
+      "btc_regime": 4,
+      "moving_averages": 6,
+      "macro": 0,
+      "entry": 4,
+      "exit": 0,
+      "risk": 0,
+      "futures": 4,
+      "alt_relative": 0,
+      "narrative": 0,
+      "liquidity": 0
+    },
+    "assets": [
+      "BTC"
+    ],
+    "rule_flags": {
+      "wait_for_weekly_confirmation": false,
+      "bitcoin_as_core": false,
+      "altcoins_as_temporary_trades": false,
+      "three_month_altcoin_horizon": false,
+      "avoid_high_leverage": false,
+      "macro_liquidity_matters": false,
+      "measure_alts_vs_btc": false,
+      "use_50w_for_confirmation": false,
+      "use_200w_for_value": false,
+      "buy_in_tranches": false,
+      "target_and_time_deadline": false
+    },
+    "leverage_mentions": [],
+    "percentage_mentions": [],
+    "price_mentions": [],
+    "time_horizon_mentions": [],
+    "indicators": [
+      "50W SMA/EMA",
+      "SMA"
+    ],
+    "action_counts": {
+      "buy": 4,
+      "sell": 0,
+      "hold": 1,
+      "wait": 0,
+      "short": 0,
+      "long": 4
+    }
+  }
+}
