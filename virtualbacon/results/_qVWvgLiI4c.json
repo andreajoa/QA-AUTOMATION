@@ -1,0 +1,80 @@
+{
+  "video_id": "_qVWvgLiI4c",
+  "title": "AVAX is Exploding, These Crypto are Next to Follow",
+  "url": "https://www.youtube.com/watch?v=_qVWvgLiI4c",
+  "tab": "streams",
+  "duration_seconds": 2283,
+  "status": "analyzed",
+  "source_method": "youtube_public_captions",
+  "processed_at": 1797700288,
+  "analysis": {
+    "transcript_sha256": "a2e7bbedd04162a7c9955e1ca98022ac89cebfa15227f8385de45f628503b76f",
+    "word_count": 5719,
+    "category_counts": {
+      "btc_regime": 43,
+      "moving_averages": 0,
+      "macro": 3,
+      "entry": 16,
+      "exit": 7,
+      "risk": 15,
+      "futures": 14,
+      "alt_relative": 0,
+      "narrative": 13,
+      "liquidity": 3
+    },
+    "assets": [
+      "BTC",
+      "ETH",
+      "SOL",
+      "LINK",
+      "AVAX",
+      "NEAR",
+      "HYPE"
+    ],
+    "rule_flags": {
+      "wait_for_weekly_confirmation": false,
+      "bitcoin_as_core": false,
+      "altcoins_as_temporary_trades": false,
+      "three_month_altcoin_horizon": false,
+      "avoid_high_leverage": false,
+      "macro_liquidity_matters": false,
+      "measure_alts_vs_btc": false,
+      "use_50w_for_confirmation": false,
+      "use_200w_for_value": false,
+      "buy_in_tranches": false,
+      "target_and_time_deadline": false
+    },
+    "leverage_mentions": [],
+    "percentage_mentions": [
+      "10%",
+      "2.75%"
+    ],
+    "price_mentions": [
+      "$ 36,300 ",
+      "$14 ",
+      "$15 ",
+      "$18 ",
+      "$20 ",
+      "$25 ",
+      "$50 "
+    ],
+    "time_horizon_mentions": [
+      "3 days",
+      "4 days",
+      "5 days",
+      "5 years",
+      "7 days",
+      "three weeks",
+      "two weeks"
+    ],
+    "indicators": [],
+    "action_counts": {
+      "buy": 3,
+      "sell": 2,
+      "hold": 5,
+      "wait": 0,
+      "short": 7,
+      "long": 7
+    }
+  }
+}
