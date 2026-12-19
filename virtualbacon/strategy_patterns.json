@@ -1,19 +1,19 @@
 {
-  "updated_at": 1797660719,
-  "videos_analyzed": 601,
+  "updated_at": 1797685671,
+  "videos_analyzed": 602,
   "source_methods": {
     "youtube_public_captions": 496,
-    "youtube_transcript_api": 105
+    "youtube_transcript_api": 106
   },
   "category_occurrences": {
-    "btc_regime": 5299,
-    "entry": 2617,
+    "btc_regime": 5304,
+    "entry": 2618,
     "futures": 2438,
     "narrative": 2185,
     "macro": 1999,
     "liquidity": 874,
     "risk": 843,
-    "exit": 758,
+    "exit": 759,
     "alt_relative": 713,
     "moving_averages": 598
   },
@@ -29,8 +29,8 @@
     "target_and_time_deadline": 1
   },
   "asset_video_counts": {
-    "BTC": 350,
-    "ETH": 241,
+    "BTC": 351,
+    "ETH": 242,
     "SOL": 116,
     "LINK": 87,
     "HYPE": 69,
@@ -45,7 +45,7 @@
     "XMR": 3
   },
   "action_occurrences": {
-    "buy": 1528,
+    "buy": 1529,
     "long": 1226,
     "hold": 904,
     "short": 756,
