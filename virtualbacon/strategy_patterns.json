@@ -1,13 +1,13 @@
 {
-  "updated_at": 1797772443,
-  "videos_analyzed": 616,
+  "updated_at": 1797791540,
+  "videos_analyzed": 618,
   "source_methods": {
-    "youtube_public_captions": 505,
+    "youtube_public_captions": 507,
     "youtube_transcript_api": 111
   },
   "category_occurrences": {
     "btc_regime": 5659,
-    "entry": 2706,
+    "entry": 2707,
     "futures": 2533,
     "narrative": 2231,
     "macro": 2094,
@@ -38,7 +38,7 @@
     "AVAX": 59,
     "NEAR": 52,
     "ADA": 40,
-    "DOGE": 37,
+    "DOGE": 38,
     "BNB": 28,
     "TAO": 10,
     "ZEC": 4,
