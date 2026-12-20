@@ -1,0 +1,95 @@
+{
+  "video_id": "xpR0YEB9GnE",
+  "title": "Institutions Accumulating Bitcoin While Retail Runs Away",
+  "url": "https://www.youtube.com/watch?v=xpR0YEB9GnE",
+  "tab": "streams",
+  "duration_seconds": 2393,
+  "status": "analyzed",
+  "source_method": "youtube_transcript_api",
+  "processed_at": 1797742968,
+  "analysis": {
+    "transcript_sha256": "52fd13c9f3840ad258b9a94769bfd7ffc265ea34d4db8123331ea4403ac3af4f",
+    "word_count": 5074,
+    "category_counts": {
+      "btc_regime": 56,
+      "moving_averages": 47,
+      "macro": 54,
+      "entry": 11,
+      "exit": 1,
+      "risk": 24,
+      "futures": 9,
+      "alt_relative": 0,
+      "narrative": 5,
+      "liquidity": 0
+    },
+    "assets": [
+      "BTC"
+    ],
+    "rule_flags": {
+      "wait_for_weekly_confirmation": false,
+      "bitcoin_as_core": false,
+      "altcoins_as_temporary_trades": false,
+      "three_month_altcoin_horizon": false,
+      "avoid_high_leverage": false,
+      "macro_liquidity_matters": false,
+      "measure_alts_vs_btc": false,
+      "use_50w_for_confirmation": false,
+      "use_200w_for_value": true,
+      "buy_in_tranches": false,
+      "target_and_time_deadline": false
+    },
+    "leverage_mentions": [
+      "2x"
+    ],
+    "percentage_mentions": [
+      "10%",
+      "17.3%",
+      "18.5%",
+      "20%",
+      "25%",
+      "27%",
+      "29%",
+      "30%",
+      "33.3%",
+      "35%",
+      "37%",
+      "4.5%",
+      "5.8%",
+      "50%",
+      "8.6%",
+      "9%"
+    ],
+    "price_mentions": [
+      "$1.3 b",
+      "$100 ",
+      "$120 ",
+      "$5 ",
+      "$600 m",
+      "$7,000 "
+    ],
+    "time_horizon_mentions": [
+      "1 day",
+      "11 days",
+      "2 days",
+      "2 months",
+      "3 months",
+      "3 weeks",
+      "4 weeks",
+      "5 months",
+      "four weeks"
+    ],
+    "indicators": [
+      "200W SMA",
+      "200D MA",
+      "SMA"
+    ],
+    "action_counts": {
+      "buy": 11,
+      "sell": 1,
+      "hold": 4,
+      "wait": 0,
+      "short": 2,
+      "long": 5
+    }
+  }
+}

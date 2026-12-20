@@ -1,0 +1,57 @@
+{
+  "video_id": "F6VgCMqiHNw",
+  "title": "How long do Bitcoin corrections last?",
+  "url": "https://www.youtube.com/shorts/F6VgCMqiHNw",
+  "tab": "shorts",
+  "duration_seconds": null,
+  "status": "analyzed",
+  "source_method": "youtube_transcript_api",
+  "processed_at": 1797744801,
+  "analysis": {
+    "transcript_sha256": "341103f9668aee5d48c57ae07188a2f1a635bfd8f69696e46c5d8a6f066317c1",
+    "word_count": 174,
+    "category_counts": {
+      "btc_regime": 3,
+      "moving_averages": 0,
+      "macro": 0,
+      "entry": 0,
+      "exit": 0,
+      "risk": 2,
+      "futures": 2,
+      "alt_relative": 0,
+      "narrative": 1,
+      "liquidity": 0
+    },
+    "assets": [
+      "BTC"
+    ],
+    "rule_flags": {
+      "wait_for_weekly_confirmation": false,
+      "bitcoin_as_core": false,
+      "altcoins_as_temporary_trades": false,
+      "three_month_altcoin_horizon": false,
+      "avoid_high_leverage": false,
+      "macro_liquidity_matters": false,
+      "measure_alts_vs_btc": false,
+      "use_50w_for_confirmation": false,
+      "use_200w_for_value": false,
+      "buy_in_tranches": false,
+      "target_and_time_deadline": false
+    },
+    "leverage_mentions": [],
+    "percentage_mentions": [],
+    "price_mentions": [],
+    "time_horizon_mentions": [
+      "70 days"
+    ],
+    "indicators": [],
+    "action_counts": {
+      "buy": 0,
+      "sell": 0,
+      "hold": 0,
+      "wait": 0,
+      "short": 1,
+      "long": 1
+    }
+  }
+}
