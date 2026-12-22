@@ -1,0 +1,79 @@
+{
+  "video_id": "i679UhXi440",
+  "title": "Trump Subpoenas Powell: Will This Push Bitcoin to $100k?",
+  "url": "https://www.youtube.com/watch?v=i679UhXi440",
+  "tab": "streams",
+  "duration_seconds": 2118,
+  "status": "analyzed",
+  "source_method": "youtube_public_captions",
+  "processed_at": 1797948530,
+  "analysis": {
+    "transcript_sha256": "cf269de154d9dee6404184c541d8b93706cc6676c415d40c74e63e07aea4b2a3",
+    "word_count": 4561,
+    "category_counts": {
+      "btc_regime": 43,
+      "moving_averages": 25,
+      "macro": 24,
+      "entry": 4,
+      "exit": 6,
+      "risk": 1,
+      "futures": 13,
+      "alt_relative": 0,
+      "narrative": 3,
+      "liquidity": 3
+    },
+    "assets": [
+      "BTC",
+      "LINK"
+    ],
+    "rule_flags": {
+      "wait_for_weekly_confirmation": false,
+      "bitcoin_as_core": true,
+      "altcoins_as_temporary_trades": false,
+      "three_month_altcoin_horizon": false,
+      "avoid_high_leverage": false,
+      "macro_liquidity_matters": true,
+      "measure_alts_vs_btc": false,
+      "use_50w_for_confirmation": true,
+      "use_200w_for_value": false,
+      "buy_in_tranches": false,
+      "target_and_time_deadline": false
+    },
+    "leverage_mentions": [],
+    "percentage_mentions": [
+      "34%",
+      "5.8%",
+      "59%",
+      "70%",
+      "72%",
+      "95%"
+    ],
+    "price_mentions": [
+      "$2.5 b",
+      "$200 b"
+    ],
+    "time_horizon_mentions": [
+      "four months",
+      "four years",
+      "nine weeks",
+      "one month",
+      "one year",
+      "six months",
+      "three months",
+      "two weeks",
+      "two years"
+    ],
+    "indicators": [
+      "50W SMA/EMA",
+      "SMA"
+    ],
+    "action_counts": {
+      "buy": 1,
+      "sell": 0,
+      "hold": 8,
+      "wait": 2,
+      "short": 6,
+      "long": 7
+    }
+  }
+}
