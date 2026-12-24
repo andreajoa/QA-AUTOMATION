@@ -1,19 +1,19 @@
 {
-  "updated_at": 1798070470,
-  "videos_analyzed": 622,
+  "updated_at": 1798095836,
+  "videos_analyzed": 623,
   "source_methods": {
     "youtube_public_captions": 511,
-    "youtube_transcript_api": 111
+    "youtube_transcript_api": 112
   },
   "category_occurrences": {
     "btc_regime": 5904,
-    "entry": 2727,
+    "entry": 2728,
     "futures": 2582,
     "narrative": 2237,
-    "macro": 2176,
+    "macro": 2178,
+    "liquidity": 924,
     "risk": 920,
-    "liquidity": 920,
-    "exit": 815,
+    "exit": 816,
     "moving_averages": 743,
     "alt_relative": 731
   },
@@ -49,7 +49,7 @@
     "long": 1304,
     "hold": 949,
     "short": 797,
-    "sell": 594,
+    "sell": 595,
     "wait": 388
   }
 }
